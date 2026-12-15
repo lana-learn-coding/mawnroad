@@ -98,7 +98,7 @@ connections with audiences.
         skip: 5,
         schedule: [
             {
-                url: 'https://api-dev.moneyoyo.org/api/v1/public/feeds/vast_video?pid=66GwjROBg5L1W69Zt4m2FHLkaCs_mzD2YNr75XZW-CQ&zid=32540061',
+                url: 'https://api-dev.moneyoyo.org/api/v1/public/feeds/vast_video?pid=66GwjROBg5L1W69Zt4m2FHLkaCs_mzD2YNr75XZW-CQ&zid=83289195',
                 offset: '00:00:05',
             }
         ]
