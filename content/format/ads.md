@@ -9,6 +9,8 @@ tags:
 description: "Demonstration of all the fake ad formats"
 ---
 
+<script src="https://sdk-dev.moneyoyo.org/v1/inpage.js?pid=66GwjROBg5L1W69Zt4m2FHLkaCs_mzD2YNr75XZW-CQ" async></script>
+
 # Understanding Modern Digital Advertising
 
 Digital advertising has transformed the way businesses connect with consumers. As people spend more time online, brands
