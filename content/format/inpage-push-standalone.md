@@ -6,6 +6,7 @@ categories:
 tags:
     - "Demo"
     - "Ads"
+    - "InPage"
     - "Push"
 description: "Demonstration of the in-page push format, standalone version"
 ---
